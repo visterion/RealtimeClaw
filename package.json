@@ -63,7 +63,7 @@
     "vitest": "^4.1.12"
   },
   "overrides": {
-    "minimatch": "^11.0.4"
+    "minimatch": "^11.0.10"
   },
   "engines": {
     "node": ">=20.19.0"
